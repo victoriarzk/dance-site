@@ -17,96 +17,109 @@ import { ChevronLeft, ChevronRight, Heart, MessageCircle, Bookmark, Share2, Play
 //
 // The placeholder stock photos below are from Unsplash (free to use).
 // ─────────────────────────────────────────────────────────────────────────────
+// ✏️ HOW TO ADD YOUR OWN INSTAGRAM PHOTOS:
+//
+// Option A — Embed a real Instagram post/reel:
+//   1. Go to your post on Instagram
+//   2. Click ··· → Embed → copy the URL inside src="..."
+//   3. Paste it into embedUrl below (leave photoUrl as is for the fallback)
+//
+// Option B — Use a direct photo URL:
+//   Set photoUrl to any image URL (e.g. from your website or a CDN)
+//   Leave embedUrl as ''
+//
+// ✏️ Update "coach", "handle", and "caption" with your own content.
+// ✏️ Update the Instagram link in the header below to your real profile.
+
 const posts = [
   {
     id: 1,
-    coach: 'Sofia Reyes',
-    handle: '@sofia.moves',
+    coach: 'Victoria',
+    handle: '@victoriarzk', // ✏️ Update with your real handle
     platform: 'instagram' as const,
     type: 'reel',
-    caption: '🔥 Friday Salsa session — feel the rhythm, lose yourself in the movement. Bookings open now!',
-    likes: '2.4k',
-    comments: '87',
-    emoji: '💃',
-    accentColor: 'text-orange-400',
-    avatarGradient: 'from-orange-500 to-rose-600',
-    // Placeholder photo (Unsplash — replace photoUrl OR set embedUrl for the real embed)
-    photoUrl: 'https://images.unsplash.com/photo-1547153760-18fc86324498?w=600&h=700&fit=crop&auto=format',
-    embedUrl: '', // set this to activate the real embed
-  },
-  {
-    id: 2,
-    coach: 'Marcus Cole',
-    handle: '@marcusondabeat',
-    platform: 'tiktok' as const,
-    type: 'reel',
-    caption: 'Breaking it down step by step 🕺 Hip-hop doesn\'t lie. New beginner slots this week!',
-    likes: '5.1k',
-    comments: '214',
+    caption: '🔥 Hip-Hop session — feel the beat, own the floor. New slots open this week!',
+    likes: '—',
+    comments: '—',
     emoji: '🕺',
     accentColor: 'text-fuchsia-400',
     avatarGradient: 'from-fuchsia-600 to-violet-700',
     photoUrl: 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=600&h=700&fit=crop&auto=format',
-    embedUrl: '',
+    embedUrl: '', // ✏️ Paste your Instagram embed URL here to show the real post
   },
   {
-    id: 3,
-    coach: 'Lena Novak',
-    handle: '@lena.studio',
+    id: 2,
+    coach: 'Victoria',
+    handle: '@victoriarzk',
     platform: 'instagram' as const,
-    type: 'post',
-    caption: 'Contemporary fusion workshop recap ✨ The energy in this session was everything.',
-    likes: '1.8k',
-    comments: '63',
-    emoji: '🌀',
-    accentColor: 'text-teal-400',
-    avatarGradient: 'from-teal-500 to-indigo-600',
-    photoUrl: 'https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=600&h=700&fit=crop&auto=format',
-    embedUrl: '',
-  },
-  {
-    id: 4,
-    coach: 'Sofia Reyes',
-    handle: '@sofia.moves',
-    platform: 'tiktok' as const,
     type: 'reel',
-    caption: 'Bachata night vibes 🌹 Can\'t stop, won\'t stop. Join us for the next session!',
-    likes: '3.2k',
-    comments: '109',
-    emoji: '🔥',
-    accentColor: 'text-rose-400',
-    avatarGradient: 'from-rose-500 to-fuchsia-600',
+    caption: 'Choreography breakdown 🎬 Every count matters. Book your class and learn this routine!',
+    likes: '—',
+    comments: '—',
+    emoji: '🎬',
+    accentColor: 'text-purple-400',
+    avatarGradient: 'from-zinc-700 to-fuchsia-700',
     photoUrl: 'https://images.unsplash.com/photo-1535525153412-5a042b9d8f27?w=600&h=700&fit=crop&auto=format',
     embedUrl: '',
   },
   {
-    id: 5,
-    coach: 'Marcus Cole',
-    handle: '@marcusondabeat',
+    id: 3,
+    coach: 'Victoria',
+    handle: '@victoriarzk',
     platform: 'instagram' as const,
     type: 'post',
-    caption: 'Afrobeats collab with the crew 🌟 Pure joy, pure culture. Book a group class today.',
-    likes: '4.7k',
-    comments: '176',
-    emoji: '🌟',
-    accentColor: 'text-yellow-400',
-    avatarGradient: 'from-yellow-500 to-orange-500',
+    caption: 'Breaking fundamentals 💥 Toprock, footwork, freeze. This is where it starts.',
+    likes: '—',
+    comments: '—',
+    emoji: '💥',
+    accentColor: 'text-orange-400',
+    avatarGradient: 'from-orange-500 to-red-600',
+    photoUrl: 'https://images.unsplash.com/photo-1547153760-18fc86324498?w=600&h=700&fit=crop&auto=format',
+    embedUrl: '',
+  },
+  {
+    id: 4,
+    coach: 'Victoria',
+    handle: '@victoriarzk',
+    platform: 'instagram' as const,
+    type: 'reel',
+    caption: 'Popping & Locking vibes 🤖 Hit, wave, freeze. Pure groove, pure control.',
+    likes: '—',
+    comments: '—',
+    emoji: '🤖',
+    accentColor: 'text-cyan-400',
+    avatarGradient: 'from-cyan-500 to-blue-600',
+    photoUrl: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&h=700&fit=crop&auto=format',
+    embedUrl: '',
+  },
+  {
+    id: 5,
+    coach: 'Victoria',
+    handle: '@victoriarzk',
+    platform: 'instagram' as const,
+    type: 'reel',
+    caption: 'Waacking session recap 💫 Fierce lines, big energy. Beginners welcome — always.',
+    likes: '—',
+    comments: '—',
+    emoji: '💫',
+    accentColor: 'text-pink-400',
+    avatarGradient: 'from-pink-500 to-rose-600',
     photoUrl: 'https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=600&h=700&fit=crop&auto=format',
     embedUrl: '',
   },
   {
     id: 6,
-    coach: 'Lena Novak',
-    handle: '@lena.studio',
+    coach: 'Victoria',
+    handle: '@victoriarzk',
     platform: 'instagram' as const,
-    type: 'reel',
-    caption: 'Ballet barre warmup — there\'s no shortcut to grace 🩰 Beginner spots available.',
-    likes: '2.9k',
-    comments: '91',
-    emoji: '🩰',
-    accentColor: 'text-violet-400',
-    avatarGradient: 'from-violet-500 to-indigo-600',
-    photoUrl: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&h=700&fit=crop&auto=format',
+    type: 'post',
+    caption: 'Krump is emotion 🔥 Raw, powerful, and deeply expressive. Ready to feel it?',
+    likes: '—',
+    comments: '—',
+    emoji: '🔥',
+    accentColor: 'text-red-400',
+    avatarGradient: 'from-red-600 to-orange-600',
+    photoUrl: 'https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=600&h=700&fit=crop&auto=format',
     embedUrl: '',
   },
 ]
@@ -266,7 +279,7 @@ export default function InstagramCarousel() {
               Follow along
             </p>
             <h2 className="font-display font-black text-5xl md:text-6xl text-white leading-none">
-              See us{' '}
+              See me{' '}
               <span className="gradient-text">in action.</span>
             </h2>
           </div>
@@ -290,22 +303,13 @@ export default function InstagramCarousel() {
 
             {/* Social links */}
             <a
-              href="https://instagram.com"
+              href="https://instagram.com/victoriarzk"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 bg-gradient-to-r from-fuchsia-500 to-orange-400 text-white font-semibold text-sm px-5 py-2.5 rounded-full hover:opacity-90 transition-opacity"
             >
               <InstagramIcon className="w-4 h-4" />
-              Instagram
-            </a>
-            <a
-              href="https://tiktok.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 bg-[#111] border border-white/15 text-white font-semibold text-sm px-5 py-2.5 rounded-full hover:bg-white/10 transition-all"
-            >
-              <TikTokIcon className="w-4 h-4" />
-              TikTok
+              @victoriarzk {/* ✏️ Update with your real handle */}
             </a>
           </div>
         </div>
@@ -351,13 +355,13 @@ export default function InstagramCarousel() {
       {/* Swap-in tip */}
       <div className="max-w-7xl mx-auto px-6 mt-8">
         <div className="glass rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center gap-3 text-sm">
-          <span className="text-2xl flex-shrink-0">💡</span>
+          <span className="text-2xl flex-shrink-0">📸</span>
           <p className="text-white/50">
-            <strong className="text-white/80">To embed real posts:</strong>{' '}
-            Set <code className="text-fuchsia-400">embedUrl</code> on any post in{' '}
-            <code className="text-fuchsia-400">InstagramCarousel.tsx</code>.
-            Instagram: post → ··· → Embed → copy the <code className="text-fuchsia-400">src</code>.
-            TikTok: <code className="text-fuchsia-400">https://www.tiktok.com/embed/v2/VIDEO_ID</code>.
+            <strong className="text-white/80">To show your real Instagram photos:</strong>{' '}
+            Open <code className="text-fuchsia-400">components/InstagramCarousel.tsx</code>, find any post,
+            and set <code className="text-fuchsia-400">embedUrl</code> to your Instagram embed URL.
+            On Instagram: go to your post → click ··· → <em>Embed</em> → copy the URL inside <code className="text-fuchsia-400">src="..."</code>.
+            Or set <code className="text-fuchsia-400">photoUrl</code> to any direct image link.
           </p>
         </div>
       </div>

@@ -15,26 +15,22 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-2">
             <a href="#" className="font-display font-bold text-2xl text-white">
-              <span className="gradient-text">Move</span>Studio
+              <span className="gradient-text">Victoria</span>
+              <span className="text-white/50">.</span>
             </a>
             <p className="text-white/40 text-sm mt-4 max-w-xs leading-relaxed">
-              World-class online dance lessons. Find your rhythm, book in seconds, pay securely via Stripe.
+              Online Hip-Hop & Choreography lessons. Book your session, pay securely, and dance — anywhere, anytime.
             </p>
             <div className="flex gap-4 mt-6">
-              {[
-                { label: 'Instagram', href: 'https://instagram.com', Icon: InstagramIcon },
-              ].map(({ label, href, Icon }) => (
-                <a
-                  key={label}
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-full glass flex items-center justify-center text-white/50 hover:text-white transition-all hover:bg-white/10"
-                  aria-label={label}
-                >
-                  <Icon className="w-5 h-5" />
-                </a>
-              ))}
+              <a
+                href="https://instagram.com/victoriarzk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full glass flex items-center justify-center text-white/50 hover:text-white transition-all hover:bg-white/10"
+                aria-label="Instagram"
+              >
+                <InstagramIcon className="w-5 h-5" />
+              </a>
             </div>
           </div>
 
@@ -42,13 +38,15 @@ export default function Footer() {
           <div>
             <p className="text-white/80 font-semibold text-sm mb-5">Navigation</p>
             <ul className="space-y-3">
-              {['Classes', 'Coaches', 'Book a class', 'Instagram'].map((item) => (
-                <li key={item}>
-                  <a
-                    href={`#${item.toLowerCase().replace(' a ', '-').replace(' ', '')}`}
-                    className="text-white/40 hover:text-white text-sm transition-colors"
-                  >
-                    {item}
+              {[
+                { label: 'Classes', href: '#classes' },
+                { label: 'About', href: '#coaches' },
+                { label: 'Book a class', href: '#book' },
+                { label: 'Instagram', href: '#instagram' },
+              ].map((item) => (
+                <li key={item.label}>
+                  <a href={item.href} className="text-white/40 hover:text-white text-sm transition-colors">
+                    {item.label}
                   </a>
                 </li>
               ))}
@@ -57,9 +55,9 @@ export default function Footer() {
 
           {/* Styles */}
           <div>
-            <p className="text-white/80 font-semibold text-sm mb-5">Dance Styles</p>
+            <p className="text-white/80 font-semibold text-sm mb-5">Styles</p>
             <ul className="space-y-3">
-              {['Salsa', 'Hip-Hop', 'Bachata', 'Contemporary', 'Ballet', 'Afrobeats'].map((style) => (
+              {['Hip-Hop', 'Choreography', 'Breaking', 'Popping & Locking', 'Krump', 'Waacking'].map((style) => (
                 <li key={style}>
                   <a
                     href="#classes"
@@ -94,14 +92,17 @@ export default function Footer() {
         {/* Bottom row */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-white/10">
           <p className="text-white/25 text-sm">
-            © {new Date().getFullYear()} MoveStudio. All rights reserved.
+            © {new Date().getFullYear()} Victoria. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
-            <a href="#" className="text-white/25 hover:text-white/60 text-sm transition-colors">
-              Privacy
+            <a href="/privacy" className="text-white/25 hover:text-white/60 text-sm transition-colors">
+              Datenschutz
             </a>
-            <a href="#" className="text-white/25 hover:text-white/60 text-sm transition-colors">
-              Terms
+            <a href="/tos" className="text-white/25 hover:text-white/60 text-sm transition-colors">
+              AGB
+            </a>
+            <a href="/impressum" className="text-white/25 hover:text-white/60 text-sm transition-colors">
+              Impressum
             </a>
             <div className="flex items-center gap-2 text-white/25 text-sm">
               <span>Powered by</span>

@@ -45,13 +45,13 @@ export default function Hero() {
       {/* Main headline */}
       <div className="relative z-10 text-center px-6 max-w-5xl">
         <h1 className="font-display font-black text-[clamp(3rem,10vw,8rem)] leading-[0.95] tracking-tight mb-6 animate-[fade-up_0.7s_0.1s_ease_forwards] opacity-0">
-          <span className="block text-white">MOVE.</span>
+          <span className="block text-white">HIT.</span>
           <span className="block gradient-text">FEEL.</span>
-          <span className="block text-white">TRANSFORM.</span>
+          <span className="block text-white">FLOW.</span>
         </h1>
 
         <p className="text-white/60 text-lg md:text-xl max-w-xl mx-auto mb-10 leading-relaxed animate-[fade-up_0.7s_0.25s_ease_forwards] opacity-0">
-          Online dance lessons with world-class coaches. Book a session, pay securely, and dance — anywhere, anytime.
+          Online Hip-Hop & Choreography lessons with Victoria. Book a session, pay securely, and dance — anywhere, anytime.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-[fade-up_0.7s_0.35s_ease_forwards] opacity-0">

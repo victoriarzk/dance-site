@@ -5,7 +5,7 @@ import { Menu, X } from 'lucide-react'
 
 const navLinks = [
   { label: 'Classes', href: '#classes' },
-  { label: 'Coaches', href: '#coaches' },
+  { label: 'About', href: '#coaches' },
   { label: 'Book', href: '#book' },
   { label: 'Instagram', href: '#instagram' },
 ]
@@ -34,8 +34,8 @@ export default function Navbar() {
           href="#"
           className="font-display font-bold text-xl tracking-tight text-white"
         >
-          <span className="gradient-text">Move</span>
-          <span className="text-white">Studio</span>
+          <span className="gradient-text">Victoria</span>
+          <span className="text-white/50">.</span>
         </a>
 
         {/* Desktop links */}

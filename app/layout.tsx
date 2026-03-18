@@ -15,12 +15,12 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'MoveStudio — Online Dance Lessons',
+  title: 'Victoria — Hip-Hop & Choreography',
   description:
-    'Book world-class online dance lessons. From hip-hop to salsa, find your rhythm with our pro coaches.',
+    'Online Hip-Hop & Choreography lessons with Victoria. Book a session, pay securely, and dance — anywhere, anytime.',
   openGraph: {
-    title: 'MoveStudio — Online Dance Lessons',
-    description: 'Book world-class online dance lessons.',
+    title: 'Victoria — Hip-Hop & Choreography',
+    description: 'Online Hip-Hop & Choreography lessons with Victoria.',
     type: 'website',
   },
 }
