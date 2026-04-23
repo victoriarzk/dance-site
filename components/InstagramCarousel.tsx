@@ -134,23 +134,7 @@ function InstagramIcon({ className }: { className?: string }) {
   )
 }
 
-function TikTokIcon({ className }: { className?: string }) {
-  return (
-    <svg className={className} viewBox="0 0 24 24" fill="currentColor">
-      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.31 6.31 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
-    </svg>
-  )
-}
-
-function MediaBadge({ platform, type }: { platform: Post['platform']; type: string }) {
-  if (platform === 'tiktok') {
-    return (
-      <div className="absolute top-3 right-3 flex items-center gap-1.5 bg-black/60 backdrop-blur-sm rounded-full px-2.5 py-1 text-white text-xs font-semibold">
-        <TikTokIcon className="w-3 h-3" />
-        TikTok
-      </div>
-    )
-  }
+function MediaBadge({ type }: { platform: string; type: string }) {
   if (type === 'reel') {
     return (
       <div className="absolute top-3 right-3 flex items-center gap-1.5 bg-black/60 backdrop-blur-sm rounded-full px-2.5 py-1 text-white text-xs font-semibold">
@@ -202,15 +186,11 @@ function CardMedia({ post }: { post: Post }) {
 
       {/* Platform icon top-left */}
       <div className="absolute top-3 left-3 bg-black/50 backdrop-blur-sm rounded-full p-1.5">
-        {post.platform === 'tiktok' ? (
-          <TikTokIcon className="w-4 h-4 text-white" />
-        ) : (
-          <InstagramIcon className="w-4 h-4 text-white" />
-        )}
+        <InstagramIcon className="w-4 h-4 text-white" />
       </div>
 
-      {/* Play button for reels/tiktok */}
-      {(post.type === 'reel' || post.platform === 'tiktok') && (
+      {/* Play button for reels */}
+      {post.type === 'reel' && (
         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/media:opacity-100 transition-opacity duration-200">
           <div className="w-14 h-14 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center">
             <Play size={20} className="text-white ml-1" fill="white" />
