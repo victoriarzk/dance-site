@@ -45,7 +45,7 @@ const posts = [
     accentColor: 'text-fuchsia-400',
     avatarGradient: 'from-fuchsia-600 to-violet-700',
     photoUrl: 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=600&h=700&fit=crop&auto=format',
-    embedUrl: ''embedUrl: 'https://www.instagram.com/p/DQ7neOnjdc6/embed/'
+    embedUrl: 'https://www.instagram.com/p/DQ7neOnjdc6/embed/'
   },
   {
     id: 2,
